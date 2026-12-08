@@ -1,0 +1,29 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title> Repositório de Mídias</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <header>
+            <h1> Meu Repositório de Mídias</h1>
+            <div class="controles">
+              <label for="uploadInput"class="btn-upload">+ Adicionar Fotos ou Vídeos</label>
+              <input type="file" id="uploadInput" accept="image/*,video/*" multiple hidden/>
+              <select id="filtroTipo">
+                <option value="todos">Todos os Arquivos</option>
+                 <option value="image">Apenas Fotos</option>
+                  <option value="video">Apenas Vídeos</option>
+              </select> 
+              <input type="text" id="buscaNome" placeholder="Buscar por nome..."/>
+            </div>
+        </header>
+<main>
+    <p id="statusVazio" class="status-vazio">Nenhuma mídia salva ainda. Adicione fotos ou vídeos acima.</p>
+        <section id="galeria" class="galeria"></section>
+</main>
+<script src="script.js"></script>
+    </body>
+</html>
